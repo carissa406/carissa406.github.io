@@ -28,6 +28,7 @@ jobs:
     - name: Install and Build 🔧
       run: |
         npm install -g mermaid.cli
+        bundle add webrick
         bundle exec jekyll build
     - name: Deploy 🚀
       if: github.event_name != 'pull_request'
